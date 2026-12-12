@@ -1,0 +1,214 @@
+{
+  "version": "1.0.0",
+  "roles": {
+    "hr_round": {
+      "label": "HR & Behavioural Round",
+      "description": "Personal motivation, teamwork, conflict resolution, and campus experience questions.",
+      "questions": [
+        {
+          "id": "hr-01",
+          "difficulty": "easy",
+          "type": "open",
+          "prompt": "Tell me about yourself and what sparked your interest in your current degree.",
+          "follow_up_cues": [
+            "Which project or coursework outside your syllabus taught you the most?",
+            "How does that connect to the role you are applying for?"
+          ],
+          "expected_elements": ["background", "academic focus", "key project or strength", "career direction"]
+        },
+        {
+          "id": "hr-02",
+          "difficulty": "medium",
+          "type": "behavioural",
+          "prompt": "Tell me about a time you worked in a college team where members disagreed on the approach. How did you handle it?",
+          "follow_up_cues": [
+            "What was the exact compromise or decision you reached?",
+            "Looking back, what would you do differently?"
+          ],
+          "expected_elements": ["situation", "task", "action", "result"]
+        },
+        {
+          "id": "hr-03",
+          "difficulty": "medium",
+          "type": "behavioural",
+          "prompt": "Describe a deadline you nearly missed or a mistake you made in a project. What did you do next?",
+          "follow_up_cues": [
+            "How did you communicate the delay or issue to your teammate or faculty?",
+            "What habit did you change afterward?"
+          ],
+          "expected_elements": ["situation", "ownership", "action", "result"]
+        },
+        {
+          "id": "hr-04",
+          "difficulty": "easy",
+          "type": "open",
+          "prompt": "What are two strengths you rely on during tough semester exams or project sprints, and one area you are actively improving?",
+          "follow_up_cues": [
+            "Can you share a specific example where that strength helped a teammate?"
+          ],
+          "expected_elements": ["specific strength", "evidence", "honest growth area", "active step"]
+        },
+        {
+          "id": "hr-05",
+          "difficulty": "hard",
+          "type": "situational",
+          "prompt": "Suppose you join a company and your first assignment uses a tool or technology you have never seen before, with a demo in five days. Walk me through your first 48 hours.",
+          "follow_up_cues": [
+            "At what point would you ask a senior mentor for help, and how would you frame your question?"
+          ],
+          "expected_elements": ["triage", "learning plan", "clarifying questions", "risk check"]
+        }
+      ]
+    },
+    "software": {
+      "label": "Software Engineering",
+      "description": "Projects, debugging, system thinking, data structures, and technical explanation clarity.",
+      "questions": [
+        {
+          "id": "swe-01",
+          "difficulty": "easy",
+          "type": "technical_project",
+          "prompt": "Walk me through the most challenging software project on your resume. What problem did it solve, and what was your exact contribution?",
+          "follow_up_cues": [
+            "What was the hardest bug or performance bottleneck you hit?",
+            "Why did you choose that database or framework over an alternative?"
+          ],
+          "expected_elements": ["problem statement", "personal role", "technical trade-off", "measurable outcome"]
+        },
+        {
+          "id": "swe-02",
+          "difficulty": "medium",
+          "type": "technical_concept",
+          "prompt": "How would you explain the difference between a REST API and a WebSocket connection to a first-year student, and when would you pick each?",
+          "follow_up_cues": [
+            "In a live interview platform with audio streaming, which one fits better and why?"
+          ],
+          "expected_elements": ["clear analogy", "request-response vs persistent", "use-case contrast"]
+        },
+        {
+          "id": "swe-03",
+          "difficulty": "medium",
+          "type": "debugging",
+          "prompt": "Imagine your college web portal becomes very slow only at 10 AM when 400 students log in together. How would you investigate the bottleneck step by step?",
+          "follow_up_cues": [
+            "How would you verify whether the bottleneck is the database, backend CPU, or network?"
+          ],
+          "expected_elements": ["measure first", "logs/metrics", "db queries vs caching", "fix verification"]
+        },
+        {
+          "id": "swe-04",
+          "difficulty": "hard",
+          "type": "system_design",
+          "prompt": "How would you design a simple URL shortener or campus notice board that handles 10,000 daily views reliably?",
+          "follow_up_cues": [
+            "What happens if two users try to create a custom slug at the exact same moment?"
+          ],
+          "expected_elements": ["core endpoints", "data schema", "edge cases", "scaling idea"]
+        },
+        {
+          "id": "swe-05",
+          "difficulty": "easy",
+          "type": "behavioural",
+          "prompt": "Tell me about a time your code worked on your laptop but failed during a demo or submission. How did you recover?",
+          "follow_up_cues": [
+            "What checklist do you use before demos now?"
+          ],
+          "expected_elements": ["situation", "root cause", "action", "result"]
+        }
+      ]
+    },
+    "core_engineering": {
+      "label": "Core Engineering",
+      "description": "Mechanical, ECE, EEE, and Civil practical fundamentals, lab work, safety, and field teamwork.",
+      "questions": [
+        {
+          "id": "core-01",
+          "difficulty": "easy",
+          "type": "technical_project",
+          "prompt": "Describe your final-year or mini-project in simple terms. What engineering constraint mattered most—cost, efficiency, power, or tolerance?",
+          "follow_up_cues": [
+            "How did you test or validate your design against that constraint?"
+          ],
+          "expected_elements": ["objective", "constraint", "measurement/testing", "result"]
+        },
+        {
+          "id": "core-02",
+          "difficulty": "medium",
+          "type": "troubleshooting",
+          "prompt": "During a lab experiment or hardware build, you get readings that are far off from your theoretical calculation. How do you isolate the cause?",
+          "follow_up_cues": [
+            "How do you separate a calibration error from a wiring or component fault?"
+          ],
+          "expected_elements": ["safety check", "calibration", "stepwise isolation", "documentation"]
+        },
+        {
+          "id": "core-03",
+          "difficulty": "medium",
+          "type": "situational",
+          "prompt": "If a senior technician on the shop floor disagrees with a design specification you brought from CAD or simulation, how would you handle that conversation?",
+          "follow_up_cues": [
+            "What could the technician see on the floor that a simulation might miss?"
+          ],
+          "expected_elements": ["respectful listening", "shared inspection", "practical tolerance", "resolution"]
+        },
+        {
+          "id": "core-04",
+          "difficulty": "hard",
+          "type": "technical_concept",
+          "prompt": "Pick one core subject from your branch—such as thermodynamics, control systems, power electronics, or structural load—and explain one real industrial failure it prevents.",
+          "follow_up_cues": [
+            "What warning sign would an engineer monitor to prevent that failure?"
+          ],
+          "expected_elements": ["principle", "real example", "safety/reliability impact"]
+        }
+      ]
+    },
+    "communication_round": {
+      "label": "Communication Round",
+      "description": "Campus screening round: self-introduction, picture description, 60-second topic talk, and situational responses.",
+      "questions": [
+        {
+          "id": "comm-01",
+          "difficulty": "easy",
+          "type": "self_intro",
+          "prompt": "Give a crisp 60-second self-introduction covering your background, one achievement you are proud of, and what you enjoy learning.",
+          "follow_up_cues": [
+            "Which one detail from your introduction would you want an interviewer to remember most?"
+          ],
+          "expected_elements": ["greeting", "academic/personal context", "achievement", "forward-looking close"]
+        },
+        {
+          "id": "comm-02",
+          "difficulty": "easy",
+          "type": "picture_description",
+          "prompt": "Picture Description: Imagine a busy college library at 7 PM before exams—some students study quietly in pairs, one student wears headphones while sketching diagrams, and sunlight fades outside tall windows. Describe this scene clearly and share one reflection it sparks for you.",
+          "visual_scene": "library_evening",
+          "follow_up_cues": [
+            "Do you personally learn better in quiet solo study or small peer groups, and why?"
+          ],
+          "expected_elements": ["scene overview", "specific details", "smooth transitions", "personal takeaway"]
+        },
+        {
+          "id": "comm-03",
+          "difficulty": "medium",
+          "type": "topic_talk",
+          "prompt": "Topic Talk (60–90 seconds): Should college attendance be mandatory, or should students be evaluated purely on projects and exams? Take a balanced stand with two clear reasons.",
+          "follow_up_cues": [
+            "What is the strongest argument from the opposite side, and how would you address it?"
+          ],
+          "expected_elements": ["clear stance", "two structured reasons", "example", "concise conclusion"]
+        },
+        {
+          "id": "comm-04",
+          "difficulty": "medium",
+          "type": "situational",
+          "prompt": "Situational Prompt: You are presenting your team project to an external panel and the projector stops working two minutes into your talk. What do you say to the panel right away, and how do you continue?",
+          "follow_up_cues": [
+            "How do you keep your voice steady and confident when something unexpected happens?"
+          ],
+          "expected_elements": ["calm acknowledgement", "pivot plan", "audience engagement"]
+        }
+      ]
+    }
+  }
+}
